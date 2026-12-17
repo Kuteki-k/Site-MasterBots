@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MasterBots 21030</title>
+    <meta
+      name="description"
+      content="Echipa de robotică MasterBots, FTC 21030, Colegiul Național de Informatică „Matei Basarab”, Râmnicu Vâlcea."
+    />
+    <link rel="icon" href="img/logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <nav>
+      <div class="w">
+        <b>
+          <img src="img/logo.png" alt="" />
+          MasterBots 21030
+        </b>
+        <div class="links">
+          <a href="#robot" data-en="Robot">Robot</a>
+          <a href="#premii" data-en="Awards">Premii</a>
+          <a href="#proiecte" data-en="Projects">Proiecte</a>
+          <a href="#echipa" data-en="Team">Echipa</a>
+          <a href="#ftc" data-en="What is FTC">Ce e FTC</a>
+          <a href="#sponsori" data-en="Sponsors">Sponsori</a>
+          <a href="#contact" data-en="Contact">Contact</a>
+        </div>
+        <button class="lang" id="lang" type="button">EN</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="w">
+        <div>
+          <span class="tag" data-en="FIRST Tech Challenge · team #21030">
+            FIRST Tech Challenge · echipa #21030
+          </span>
+          <h1>Master<span>Bots</span></h1>
+          <p
+            data-en="The robotics club of the “Matei Basarab” National College of Informatics in Râmnicu Vâlcea, Romania. We have been building and programming robots for FTC since 2021."
+          >
+            Clubul de robotică al Colegiului Național de Informatică „Matei Basarab” din Râmnicu
+            Vâlcea. Construim și programăm roboți pentru competiția FTC din 2021.
+          </p>
+          <a class="btn" href="#robot" data-en="See the robot">Vezi robotul</a>
+          <a class="btn ghost" href="#contact" data-en="Contact us">Contactează-ne</a>
+        </div>
+        <div class="hand">
+          <img
+            src="img/logo.png"
+            alt="Logo MasterBots: o mână robotică"
+            data-en-alt="MasterBots logo: a robotic hand"
+          />
+        </div>
+      </div>
+    </header>
+
+    <main class="w">
+
+      <!-- ===== ROBOT ===== -->
+      <section id="robot">
+        <h2 data-en="Our robot">Robotul nostru</h2>
+        <p class="lead" data-en="Tap a number or a part to see where it is on the robot.">
+          Atinge un număr sau o componentă ca să vezi unde se află pe robot.
+        </p>
+        <div class="map">
+          <div class="photo" id="photo">
+            <img
+              src="img/harta.jpg"
+              alt="Robotul MasterBots văzut de sus"
+              data-en-alt="The MasterBots robot seen from above"
+            />
+          </div>
+          <ol id="parts"></ol>
+        </div>
+        <div class="gal">
+          <button>
+            <img src="img/unghi.jpg" alt="Vedere de ansamblu" data-en-alt="Overall view" />
+            <span data-en="Overall view">Vedere de ansamblu</span>
+          </button>
+          <button>
+            <img src="img/fata.jpg" alt="Din față: colectorul" data-en-alt="Front: the intake" />
+            <span data-en="Front: the intake">Din față: colectorul</span>
+          </button>
+          <button>
+            <img src="img/sus.jpg" alt="De sus: interiorul" data-en-alt="Top: the inside" />
+            <span data-en="Top: the inside">De sus: interiorul</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ===== PREMII ===== -->
+      <section id="premii">
+        <h2 data-en="Awards and seasons">Premii și sezoane</h2>
+        <p class="lead" data-en="Our FTC journey, from our rookie year to today.">
+          Drumul nostru în FTC, din anul de debut până azi.
+        </p>
+        <div class="log">
+          <div class="row">
+            <time>2026–2027</time>
+            <strong>BIOBUZZ</strong>
+            <span data-en="Current season.">Sezonul în desfășurare.</span>
+          </div>
+          <div class="row">
+            <time>2025–2026</time>
+            <strong>DECODE</strong>
+            <span
+              data-en="8 wins and 8 losses in official matches. 18th of 24 at the Central League Tournament."
+            >
+              8 victorii și 8 înfrângeri în meciurile oficiale. Locul 18 din 24 la turneul Ligii
+              Centrale.
+            </span>
+          </div>
+          <div class="row">
+            <time>2024–2025</time>
+            <strong>INTO THE DEEP</strong>
+            <span data-en="7 wins and 9 losses in official matches.">
+              7 victorii și 9 înfrângeri în meciurile oficiale.
+            </span>
+          </div>
+          <div class="row win">
+            <time>2023–2024</time>
+            <strong>CENTERSTAGE</strong>
+            <span data-en="<b>Connect Award, 3rd place</b>, at RO #3 Timișoara, February 2024.">
+              <b>Connect Award, locul 3</b>, la etapa RO #3 Timișoara, februarie 2024.
+            </span>
+          </div>
+          <div class="row">
+            <time>2022–2023</time>
+            <strong>POWERPLAY</strong>
+            <span data-en="3 wins and 3 losses at the Bucharest qualifier.">
+              3 victorii și 3 înfrângeri la etapa de calificare București.
+            </span>
+          </div>
+          <div class="row">
+            <time>2021–2022</time>
+            <strong>FREIGHT FRENZY</strong>
+            <span data-en="Rookie season. 25th of 61 at the Iași and Bucharest regional.">
+              Sezonul de debut. Locul 25 din 61 la regionala Iași și București.
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PROIECTE ===== -->
+      <section id="proiecte">
+        <h2 data-en="Projects and models">Proiecte și modele</h2>
+        <p class="lead" data-en="Our robots from each season and the club's projects.">
+          Aici adunăm roboții din fiecare sezon și proiectele clubului.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <h3 data-en="The robot in the gallery">Robotul actual din galerie</h3>
+            <p
+              data-en="Mecanum drivetrain, elastic roller intake, belt transport and a 3D-printed guide."
+            >
+              Șasiu cu roți mecanum, colector cu rolă elastică, transport pe curele și piesă de
+              ghidaj printată 3D.
+            </p>
+          </div>
+          <div class="card slot">
+            <h3 data-en="Robots from past seasons">Roboții din sezoanele trecute</h3>
+            <p data-en="Photos and descriptions coming soon.">
+              Fotografiile și descrierile apar în curând.
+            </p>
+          </div>
+          <div class="card slot">
+            <h3 data-en="Community projects">Proiecte în comunitate</h3>
+            <p data-en="Demos, workshops and events. Details coming soon.">
+              Demonstrații, ateliere și evenimente. Detalii în curând.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ECHIPA ===== -->
+      <section id="echipa">
+        <h2 data-en="The team">Echipa</h2>
+        <p class="lead" data-en="Students of “Matei Basarab” College. Member photos coming soon.">
+          Elevi ai Colegiului „Matei Basarab”. Fotografiile membrilor apar în curând.
+        </p>
+        <div class="grid team">
+          <div class="card member lead-m">
+            <div class="ava" aria-hidden="true">AE</div>
+            <h3>Avram Eliza Maria</h3>
+            <p data-en="Marketing lead">Lider marketing</p>
+          </div>
+          <div class="card member lead-m">
+            <div class="ava" aria-hidden="true">AI</div>
+            <h3>Ababi Ivascu Iustin</h3>
+            <p data-en="3D design lead">Lider proiectare 3D</p>
+          </div>
+          <div class="card member lead-m">
+            <div class="ava" aria-hidden="true">LN</div>
+            <h3>Lupu Nicolae Eduard</h3>
+            <p data-en="Programming lead">Lider programare</p>
+          </div>
+          <div class="card member lead-m">
+            <div class="ava" aria-hidden="true">BG</div>
+            <h3>Bărbulescu Pacaleanu George Andy</h3>
+            <p data-en="Mechanics lead">Lider mecanică</p>
+          </div>
+          <div class="card member">
+            <div class="ava" aria-hidden="true">TR</div>
+            <h3>Titus Rareș Andrei</h3>
+            <p data-en="Driver">Driver</p>
+          </div>
+          <div class="card member">
+            <div class="ava" aria-hidden="true">OA</div>
+            <h3>Oroșanu Alexandru Daniel</h3>
+            <p data-en="Mechanics">Mecanică</p>
+          </div>
+          <div class="card member">
+            <div class="ava" aria-hidden="true">PM</div>
+            <h3>Popescu Maria Renata</h3>
+            <p data-en="Mechanics">Mecanică</p>
+          </div>
+          <div class="card member">
+            <div class="ava" aria-hidden="true">BR</div>
+            <h3>Briu Rosu Raisa</h3>
+            <p data-en="Marketing">Marketing</p>
+          </div>
+          <div class="card member">
+            <div class="ava" aria-hidden="true">RA</div>
+            <h3>Ruță Ania Ștefania</h3>
+            <p data-en="Marketing">Marketing</p>
+          </div>
+        </div>
+        <div class="card join">
+          <div>
+            <h3 data-en="Join the team">Alătură-te echipei</h3>
+            <p
+              data-en="Are you a student at Matei Basarab and curious about mechanics, programming, 3D design or communication? Write to us, no experience needed to ask."
+            >
+              Ești elev la „Matei Basarab” și te atrag mecanica, programarea, designul 3D sau
+              comunicarea? Scrie-ne, nu îți trebuie experiență ca să întrebi.
+            </p>
+          </div>
+          <div>
+            <a
+              class="btn"
+              href="https://www.instagram.com/masterbots.team/"
+              target="_blank"
+              rel="noopener"
+              data-en="Message us on Instagram"
+            >
+              Scrie-ne pe Instagram
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FTC ===== -->
+      <section id="ftc">
+        <h2 data-en="What is FTC?">Ce este FTC?</h2>
+        <p
+          class="lead"
+          data-en="FIRST Tech Challenge is an international robotics competition for students aged 12 to 18, organised by FIRST."
+        >
+          FIRST Tech Challenge este o competiție internațională de robotică pentru elevi de 12–18
+          ani, organizată de FIRST.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <h3 data-en="We build">Construim</h3>
+            <p
+              data-en="Each season brings a new game. Teams design, build and program their own robot for it."
+            >
+              Fiecare sezon aduce un joc nou. Echipele proiectează, construiesc și programează un
+              robot pentru el.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-en="We compete">Concurăm</h3>
+            <p
+              data-en="Matches are played in alliances of two teams, with an autonomous period followed by a driver-controlled one."
+            >
+              Meciurile se joacă în alianțe de câte două echipe, cu o perioadă autonomă urmată de
+              una controlată de piloți.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-en="We present">Prezentăm</h3>
+            <p
+              data-en="Judges also look at the engineering portfolio, teamwork and community involvement."
+            >
+              Jurații apreciază și portofoliul ingineresc, munca în echipă și implicarea în
+              comunitate.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== SPONSORI ===== -->
+      <section id="sponsori">
+        <h2 data-en="Support the team">Susține echipa</h2>
+        <p
+          class="lead"
+          data-en="Parts, motors, electronics and travel to competitions cost money. A sponsor helps us build and learn more."
+        >
+          Piesele, motoarele, electronica și deplasările la competiții costă. Un sponsor ne ajută să
+          construim și să învățăm mai mult.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <h3 data-en="Funding">Finanțare</h3>
+            <p data-en="For parts, registration and travel.">
+              Pentru piese, înscriere și deplasări.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-en="Materials and services">Materiale și servicii</h3>
+            <p data-en="Components, tools, 3D printing or metal cutting.">
+              Componente, scule, printare 3D sau debitare de metal.
+            </p>
+          </div>
+          <div class="card">
+            <h3 data-en="What we offer">Ce oferim</h3>
+            <p data-en="Your logo on our site and robot, plus a mention on our social media.">
+              Logo-ul vostru pe site și pe robot, plus mențiune pe rețelele noastre sociale.
+            </p>
+          </div>
+        </div>
+        <p style="margin-top: 22px">
+          <a class="btn" href="#contact" data-en="Become a sponsor">Devino sponsor</a>
+        </p>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="w">
+        <h2 data-en="Let's talk">Hai să vorbim</h2>
+        <p class="mail" id="mail">masterbots.team@gmail.com</p>
+        <p>
+          <button class="btn" id="copy" data-en="Copy address">Copiază adresa</button>
+          <a class="btn ghost" href="mailto:masterbots.team@gmail.com" data-en="Send e-mail">
+            Trimite e-mail
+          </a>
+        </p>
+        <p>
+          <a
+            class="btn ghost"
+            href="https://www.instagram.com/masterbots.team/"
+            target="_blank"
+            rel="noopener"
+          >
+            Instagram
+          </a>
+          <a
+            class="btn ghost"
+            href="https://www.tiktok.com/@masterbots.team?lang=ro-RO"
+            target="_blank"
+            rel="noopener"
+          >
+            TikTok
+          </a>
+          <a
+            class="btn ghost"
+            href="https://www.facebook.com/masterbots.team"
+            target="_blank"
+            rel="noopener"
+          >
+            Facebook
+          </a>
+        </p>
+        <p>
+          MasterBots · FTC 21030 · Colegiul Național de Informatică „Matei Basarab”, Râmnicu Vâlcea
+        </p>
+      </div>
+    </footer>
+
+    <dialog id="zoom"><img alt="" /></dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
