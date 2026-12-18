@@ -78,7 +78,7 @@ P.forEach(([n, t, x, y, en, et], i) => {
 });
 pick(0);
 const z = document.getElementById("zoom");
-document.querySelectorAll(".gal button").forEach(
+document.querySelectorAll(".gal button, .reg button, .orig button, .thumbs button, .cur button").forEach(
   (b) =>
     (b.onclick = () => {
       const s = b.firstElementChild;
